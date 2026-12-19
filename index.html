@@ -4,9 +4,8 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <title>Your Name, MC and event host</title>
-    <meta name="claude:search"
-        content="A one-page interactive CV website for an MC (event host). Visitors switch between event types to see a sample run of show, filter past experience, and build a booking message to copy. It has a dark stage look with a gold spotlight that follows the pointer.">
+    <title>MC Thanh Vy</title>
+    <meta name="claude:search" content="Trang CV một trang của MC Thanh Vy: sự kiện, truyền hình, video, kinh nghiệm, đối tác và liên hệ. Giao diện sân khấu nền đỏ với ánh sáng vàng theo con trỏ chuột.">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,400&display=swap" rel="stylesheet">
     <style>
         :root {
@@ -56,7 +55,7 @@
         h3,
         .big {
             font-family: 'Playfair Display', Georgia, serif;
-            line-height: 1.05
+            line-height: 1.5
         }
 
         nav {
@@ -617,6 +616,39 @@
             will-change: transform
         }
 
+
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+            gap: 20px
+        }
+
+        .video-card {
+            padding: 14px
+        }
+
+        .video-frame {
+            position: relative;
+            aspect-ratio: 16/9;
+            border-radius: 16px;
+            overflow: hidden;
+            background: #000
+        }
+
+        .video-frame iframe,
+        .video-frame video {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            border: 0
+        }
+
+        .video-card h3 {
+            margin: 12px 4px 2px;
+            font-size: 1.1rem;
+            color: var(--accent)
+        }
     </style>
 </head>
 
@@ -636,12 +668,11 @@
             <div class="hero-copy">
                 <h1>MC THANH VY</h1>
                 <p>Giới thiệu bản thân.</p>
-                <a class="btn" href="#book">Check my availability</a>
+                <a class="btn" href="#contact">Liên hệ</a>
             </div>
         </div>
     </header>
-    <nav><a href="#show">SỰ KIỆN</a><a href="#tv">TRUYỀN HÌNH</a><a href="#work">Experience</a><a
-            href="#partners">Partners</a><a href="#book">Book</a><a href="#contact">Contact</a></nav>
+    <nav><a href="#show">SỰ KIỆN</a><a href="#tv">TRUYỀN HÌNH</a><a href="#video">VIDEO</a><a href="#work">KINH NGHIỆM</a><a href="#partners">ĐỐI TÁC</a><a href="#contact">LIÊN HỆ</a></nav>
     <main>
         <section class="w" id="show">
             <h2>SỰ KIỆN</h2>
@@ -663,62 +694,44 @@
                 </div>
             </div>
         </section>
+        <section class="w" id="video">
+            <h2>VIDEO</h2>
+            <div class="video-grid" id="video-grid"></div>
+        </section>
         <dialog id="box" aria-label="Photo viewer">
             <div id="box-title"></div>
             <div id="big"></div>
             <div id="thumbs"></div>
             <div class="row" style="margin:0;justify-content:center"><button type="button"
-                    id="prev">Previous</button><button type="button" id="next">Next</button><button type="button"
-                    class="main" id="close">Close</button></div>
+                    id="prev">Trước</button><button type="button" id="next">Sau</button><button type="button"
+                    class="main" id="close">Đóng</button></div>
         </dialog>
         <section class="w" id="work">
-            <h2>Experience</h2>
+            <h2>KINH NGHIỆM</h2>
             <div class="row" id="filters"></div>
             <div class="split">
                 <article class="card job" data-t="Giảng dạy MC Nhí"><span class="big">Giảng dạy MC Nhí</span>
-                    <h3></h3>
-                    <p class="soft">Venue, students and your role.</p>
                     <div class="job-trio"></div>
                 </article>
                 <article class="card job" data-t="Mentor cuộc thi"><span class="big">Mentor cuộc thi</span>
-                    <h3></h3>
-                    <p class="soft">Contest, mentees and your role.</p>
                     <div class="job-trio"></div>
                 </article>
                 <article class="card job" data-t="Quán quân cuộc thi"><span class="big">Quán quân cuộc thi</span>
-                    <h3></h3>
-                    <p class="soft">Contest, year and achievement.</p>
                     <div class="job-trio"></div>
                 </article>
                 <article class="card job job-wide" data-t="Lồng tiếng"><span class="big">Lồng tiếng</span>
-                    <h3></h3>
-                    <p class="soft">Voice-over, TVC và lồng tiếng nhân vật.</p>
                     <div class="audio-list" id="voice-samples"></div>
                 </article>
             </div>
         </section>
         <section class="w" id="partners">
-            <h2>Partners and clients</h2>
+            <h2>ĐỐI TÁC</h2>
             <div class="marquee">
                 <div class="track" id="track"></div>
             </div>
         </section>
-        <section class="w" id="book">
-            <h2>Book your date</h2>
-            <div class="split">
-                <form id="f" onsubmit="return false">
-                    <label>Event<select id="ev"></select></label>
-                    <label>Date<input type="date" id="date"></label>
-                    <label>Venue<input id="venue" placeholder="Hotel or hall name"></label>
-                </form>
-                <div class="card">
-                    <p id="msg"></p><button class="main" id="copy" type="button">Copy message</button>
-                    <p class="soft">Send it to: your phone, Zalo or email.</p>
-                </div>
-            </div>
-        </section>
         <section class="w" id="contact">
-            <h2>Contact</h2>
+            <h2>LIÊN HỆ</h2>
             <div class="contact-grid">
                 <a class="card contact-item" href="tel:0900000000">
                     <div class="contact-ico" aria-hidden="true">
@@ -728,7 +741,7 @@
                                 d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.86 19.86 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z" />
                         </svg>
                     </div>
-                    <div class="contact-meta"><span>Phone</span><strong>0900 000 000</strong></div>
+                    <div class="contact-meta"><span>Điện thoại</span><strong>0900 000 000</strong></div>
                 </a>
                 <a class="card contact-item" href="mailto:thanhvy.mc@example.com">
                     <div class="contact-ico" aria-hidden="true">
@@ -776,14 +789,14 @@
         },
         "Chính luận": {
             events: [
-                { title: "Chương trình: Phòng ngừa tội phạm lừa đảo trên không gian mạng qua hệ thống ngân hàng", photos: ['', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/anm.jpg', ''] },
-                { title: "Ngày hội tư vấn tuyển sinh - S.O.K", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/sok1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/sok2.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/sok3.jpg'] }
+                { title: "Chương trình: Phòng ngừa tội phạm lừa đảo trên không gian mạng qua hệ thống ngân hàng", photos: ['', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/anm.jpg', ''] }
             ]
         },
         "Workshop": {
             events: [
                 { title: "WORKSHOP “CHẤP NHIÊN - KHAI PHÓNG THANH ÂM” - Trường Đại học Luật Hà Nội", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/law1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/law2.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/law3.jpg'] },
-                { title: "DYM x Panasonic R&D - Chương trình Mental Health: Giảm căng thẳng, lo âu", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/pana1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/pana2.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/pana3.jpg'] }
+                { title: "DYM x Panasonic R&D - Chương trình Mental Health: Giảm căng thẳng, lo âu", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/pana1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/pana2.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/pana3.jpg'] },
+                { title: "Ngày hội tư vấn tuyển sinh - S.O.K", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/sok1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/sok2.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/sok3.jpg'] }
             ]
         },
         "Cuộc thi": {
@@ -887,10 +900,7 @@
             row.className = 'ev-row';
             const head = document.createElement('div');
             head.className = 'ev-head';
-            head.append(
-                Object.assign(document.createElement('h3'), { textContent: ev.title }),
-                Object.assign(document.createElement('p'), { className: 'soft', textContent: ev.desc })
-            );
+            head.append(Object.assign(document.createElement('h3'), { textContent: ev.title }));
             const grid = document.createElement('div');
             grid.className = 'ev-photos';
             photoGrid(grid, ev.title, ev.photos);
@@ -920,12 +930,12 @@
         }
                 setupShow(E, 'types', 'show-panel', 'show-events', 'show-more');
         setupShow(TV, 'tv-types', 'tv-panel', 'tv-events', 'tv-more');
-        chips($('filters'), ['All', 'Giảng dạy MC Nhí', 'Mentor cuộc thi', 'Quán quân cuộc thi', 'Lồng tiếng'], t => document.querySelectorAll('.job').forEach(j => j.hidden = t !== 'All' && j.dataset.t !== t));
+        chips($('filters'), ['Tất cả', 'Giảng dạy MC Nhí', 'Mentor cuộc thi', 'Quán quân cuộc thi', 'Lồng tiếng'], t => document.querySelectorAll('.job').forEach(j => j.hidden = t !== 'Tất cả' && j.dataset.t !== t));
         document.querySelectorAll('.job').forEach(j => {
             const box = j.querySelector('.job-trio');
             if (box) photoGrid(box, j.dataset.t, EXP_PHOTOS[j.dataset.t] || ['', '', '']);
         });
-        $('voice-samples').replaceChildren(...VOICE_SAMPLES.map(s => {
+        $('voice-samples').replaceChildren(...VOICE_SAMPLES.filter(s => s.src).map(s => {
             const wrap = document.createElement('div');
             wrap.className = 'audio-item';
             wrap.append(Object.assign(document.createElement('div'), { className: 'audio-title', textContent: s.title }));
@@ -934,13 +944,8 @@
             audio.preload = 'none';
             if (s.src) audio.src = s.src;
             wrap.append(audio);
-            if (!s.src) wrap.append(Object.assign(document.createElement('div'), { className: 'audio-note', textContent: 'Thêm file âm thanh (.mp3 / .wav) vào VOICE_SAMPLES' }));
             return wrap;
         }));
-        [['Sự kiện', E], ['Truyền hình', TV]].forEach(([label, data]) => { const g = document.createElement('optgroup'); g.label = label; Object.keys(data).forEach(k => g.append(new Option(k))); $('ev').append(g) });
-        function msg() { const d = $('date').value.split('-').reverse().join('/'); $('msg').textContent = `Hi, I would like to book you as MC.\nEvent: ${$('ev').value}\nDate: ${d || 'to be confirmed'}\nVenue: ${$('venue').value || 'to be confirmed'}`; $('copy').textContent = 'Copy message' }
-        $('f').oninput = msg; msg();
-        $('copy').onclick = async () => { try { await navigator.clipboard.writeText($('msg').textContent); $('copy').textContent = 'Copied' } catch (e) { getSelection().selectAllChildren($('msg')); $('copy').textContent = 'Selected, now copy it' } };
         $('prev').onclick = () => show(cur - 1); $('next').onclick = () => show(cur + 1); $('close').onclick = () => $('box').close();
         [...PARTNERS, ...PARTNERS].forEach((p, i) => {
             const d = document.createElement('div');
@@ -960,6 +965,34 @@
             used = true; nx = e.pageX - ox; ny = e.pageY - oy;
             if (!raf) raf = requestAnimationFrame(() => { place(nx, ny); raf = 0 });
         });
+            // VIDEO: điền mã YouTube (phần sau v=) vào youtube, hoặc link file .mp4 (dưới 20MB) vào src
+        const VIDEOS = [
+            { title: "Video 1", youtube: "oi7kII2_w_8?", src: "" },
+            { title: "Video 2", youtube: "", src: "" },
+            { title: "Video 3", youtube: "", src: "" }
+        ];
+        const shownVideos = VIDEOS.filter(v => v.youtube || v.src);
+        $('video-grid').replaceChildren(...(shownVideos.length ? shownVideos.map(v => {
+            const card = document.createElement('article');
+            card.className = 'card video-card';
+            const frame = document.createElement('div');
+            frame.className = 'video-frame';
+            if (v.youtube) {
+                const f = document.createElement('iframe');
+                f.src = 'https://www.youtube-nocookie.com/embed/' + v.youtube;
+                f.title = v.title;
+                f.loading = 'lazy';
+                f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+                f.allowFullscreen = true;
+                frame.append(f);
+            } else {
+                const vid = document.createElement('video');
+                vid.src = v.src; vid.controls = true; vid.preload = 'none'; vid.playsInline = true;
+                frame.append(vid);
+            }
+            card.append(frame, Object.assign(document.createElement('h3'), { textContent: v.title }));
+            return card;
+        }) : [Object.assign(document.createElement('p'), { className: 'soft', textContent: 'Video sắp được cập nhật.' })]));
     </script>
 </body>
 
