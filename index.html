@@ -667,7 +667,8 @@
         <div class="w hero">
             <div class="hero-copy">
                 <h1>MC THANH VY</h1>
-                <p>Giới thiệu bản thân.</p>
+                <h2>Duyên dáng - Năng lượng - Nhaỵ bén</h2>
+                <p>MC Thanh Vy thân chào quý đối tác, khách hàng! Với kinh nghiệm dẫn dắt nhiều thể loại chương trình từ sự kiện đến truyền hình cùng những vốn trải nghiệm khác trong lĩnh vực báo chí, truyền thông, sự kiện. MC Thanh Vy rất hân hạnh được làm việc với các quý đối tác, khách hàng!</p>
                 <a class="btn" href="#contact">Liên hệ</a>
             </div>
         </div>
@@ -696,6 +697,7 @@
         </section>
         <section class="w" id="video">
             <h2>VIDEO</h2>
+            <div class="row" id="video-types"></div>
             <div class="video-grid" id="video-grid"></div>
         </section>
         <dialog id="box" aria-label="Photo viewer">
@@ -733,7 +735,7 @@
         <section class="w" id="contact">
             <h2>LIÊN HỆ</h2>
             <div class="contact-grid">
-                <a class="card contact-item" href="tel:0900000000">
+                <a class="card contact-item" href="tel:0773917421">
                     <div class="contact-ico" aria-hidden="true">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round">
@@ -741,9 +743,9 @@
                                 d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.86 19.86 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z" />
                         </svg>
                     </div>
-                    <div class="contact-meta"><span>Điện thoại</span><strong>0900 000 000</strong></div>
+                    <div class="contact-meta"><span>Điện thoại</span><strong>0773 917 421</strong></div>
                 </a>
-                <a class="card contact-item" href="mailto:thanhvy.mc@example.com">
+                <a class="card contact-item" href="mailto:vydang393@gmail.com">
                     <div class="contact-ico" aria-hidden="true">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                             stroke-linecap="round" stroke-linejoin="round">
@@ -751,9 +753,9 @@
                             <path d="m22 7-10 7L2 7" />
                         </svg>
                     </div>
-                    <div class="contact-meta"><span>Email</span><strong>thanhvy.mc@example.com</strong></div>
+                    <div class="contact-meta"><span>Email</span><strong>vydang393@gmail.com</strong></div>
                 </a>
-                <a class="card contact-item" href="https://zalo.me/0900000000" target="_blank" rel="noopener">
+                <a class="card contact-item" href="https://zalo.me/0773917421" target="_blank" rel="noopener">
                     <div class="contact-ico" aria-hidden="true">
                         <svg viewBox="0 0 24 24" fill="none">
                             <rect x="2" y="2" width="20" height="20" rx="6" stroke="currentColor" stroke-width="2" />
@@ -761,16 +763,16 @@
                                 font-weight="700" font-family="sans-serif">Zalo</text>
                         </svg>
                     </div>
-                    <div class="contact-meta"><span>Zalo</span><strong>zalo.me/0900000000</strong></div>
+                    <div class="contact-meta"><span>Zalo</span><strong>https://zalo.me/0773917421</strong></div>
                 </a>
-                <a class="card contact-item" href="https://facebook.com/yourpage" target="_blank" rel="noopener">
+                <a class="card contact-item" href="https://www.facebook.com/thanhvy.mc/?locale=vi_VN" target="_blank" rel="noopener">
                     <div class="contact-ico" aria-hidden="true">
                         <svg viewBox="0 0 24 24" fill="currentColor">
                             <path
                                 d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.6-1.5h1.6V4.9c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4.1V11H7.7v3h2.6v8h3.2z" />
                         </svg>
                     </div>
-                    <div class="contact-meta"><span>Facebook</span><strong>facebook.com/yourpage</strong></div>
+                    <div class="contact-meta"><span>Facebook</span><strong>https://www.facebook.com/thanhvy.mc</strong></div>
                 </a>
             </div>
         </section>
@@ -780,10 +782,9 @@
         const E = {
         "Âm nhạc": {
             events: [
-                { title: "Khai Niên 2026 - Đại nhạc hội chào đón tân sinh viên khoa Chủ nghĩa xã hội khoa học - Học viện Báo chí và Tuyên truyền", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/wanderia1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/wanderia2.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/wanderia3.jpg'] },
-                { title: "“FPS 2025 - SEN'S RESONANCE” - Đại nhạc hội chào đón tân sinh viên khoa Chính trị học - Học viện Báo chí và Tuyên truyền", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/sen3.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/sen1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/sen2.jpg'] },
-                { title: "“ASCENSION - 2025” - Nhạc hội chào tân sinh viên Trường Đại học Y tế Công cộng", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/yte1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/yte2.jpg', ''] },
-                { title: "THANKS PARTY MAESTRO OF BEAUTY - BẬC THẦY CỦA BIẾN HOÁ", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/maestro11.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/maestro22.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/maestro3.jpg'] },
+                { title: "Khai Niên 2026 - Đại nhạc hội chào đón tân sinh viên khoa Chủ nghĩa xã hội khoa học - Học viện Báo chí và Tuyên truyền", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/wanderia2.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/wanderia1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/wanderia3.jpg'] },
+                { title: "“ASCENSION - 2025” - Nhạc hội chào tân sinh viên Trường Đại học Y tế Công cộng", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/yte3.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/yte2.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/yte1.jpg'] },
+                { title: "“FPS 2025 - SEN'S RESONANCE” - Đại nhạc hội chào đón tân sinh viên khoa Chính trị học - Học viện Báo chí và Tuyên truyền", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/sen_replace2.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/sen_replace1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/sen2.jpg'] },
                 { title: "ĐÊM NHẠC TREESOUND - TREEBEE LÀNG HOA", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/beetree1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/beetree2.jpg', ''] }
             ]
         },
@@ -795,14 +796,15 @@
         "Workshop": {
             events: [
                 { title: "WORKSHOP “CHẤP NHIÊN - KHAI PHÓNG THANH ÂM” - Trường Đại học Luật Hà Nội", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/law1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/law2.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/law3.jpg'] },
+                { title: "THANKS PARTY MAESTRO OF BEAUTY - BẬC THẦY CỦA BIẾN HOÁ", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/maestro22.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/maestro11.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/maestro3.jpg'] },
                 { title: "DYM x Panasonic R&D - Chương trình Mental Health: Giảm căng thẳng, lo âu", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/pana1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/pana2.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/pana3.jpg'] },
-                { title: "Ngày hội tư vấn tuyển sinh - S.O.K", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/sok1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/sok2.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/sok3.jpg'] }
+                { title: "Ngày hội tư vấn tuyển sinh - S.O.K", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/sok1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/sok3.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/sok2.jpg'] }
             ]
         },
         "Cuộc thi": {
             events: [
-                { title: "Cuộc thi Giọng hát trẻ", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/youthvoice1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/youthvoice5.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/youthvoice3.jpg'] },
-                { title: "Chung kết cuộc thi VOICE OUT LOUD - Liên Chi Đoàn Khoa Ngoại Ngữ Pháp Lý - Trường Đại học Luật Hà Nội", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/vol1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/vol2.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/vol3.jpg'] },
+                { title: "Cuộc thi Giọng hát trẻ", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/youthvoice3.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/youthvoice1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/youthvoice5.jpg'] },
+                { title: "Chung kết cuộc thi VOICE OUT LOUD - Liên Chi Đoàn Khoa Ngoại Ngữ Pháp Lý - Trường Đại học Luật Hà Nội", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/vol2.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/vol1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/vol3.jpg'] },
                 { title: "FESTIVAL PIANO TALENT TOÀN QUỐC 2026", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/piano.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/piano2.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/piano3.jpg'] },
                 { title: "Chung khảo casting - AJC Film Labs Project", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/filmjabs1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/filmjabs2.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/filmjabs3.jpg'] },
                 { title: "Phần thi Người đẹp Báo chí - Press Beauty 2025", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/beautypress1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/beautypress2.jpg'] }
@@ -812,7 +814,7 @@
     const TV = {
         "Bản tin": {
             events: [
-                { title: "MC-BTV Bản tin An Viên 24h - Kênh truyền hình HTV5 Bchannel", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/others/bantin/pic1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/others/bantin/pic2.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/others/bantin/pic3.jpg'] }
+                { title: "MC-BTV Bản tin An Viên 24h - Kênh truyền hình HTV5 Bchannel", photos: ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/tv/bantin/pic1.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/tv/bantin/pic2.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/tv/bantin/pic3.jpg'] }
             ]
         },
         "Talkshow": {
@@ -831,8 +833,8 @@
         };
         const EXP_PHOTOS = {
             "Giảng dạy MC Nhí": ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/other/mcnhi/z8300618902879_cd596861971c8e637914adede6d30870.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/other/mcnhi/z8300618958485_0cf3ac7d3eed536460358f90c25570cd.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/other/mcnhi/z8300618989588_e957515d6cdd088604bbcaa9b4ab66ec.jpg'],
-            "Mentor cuộc thi": ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/other/mentor/IMG8768.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/other/mentor/NUU00176.jpeg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/other/mentor/NUU00185.jpeg'],
-            "Quán quân cuộc thi": ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/other/winner/IMG_8881.JPG', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/other/winner/IMG_8884.JPG', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/other/winner/IMG_8885.JPG']
+            "Mentor cuộc thi": ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/other/mentor/IMG8768.jpg', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/other/mentor/NUU00176.jpeg', ''],
+            "Quán quân cuộc thi": ['https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/other/winner/IMG_8884.JPG', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/other/winner/IMG_8881.JPG', 'https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/other/winner/IMG_8885.JPG']
         };
         const VOICE_SAMPLES = [
             { title: "Mẫu giọng 1 — Quảng cáo / TVC", src: "https://cdn.jsdelivr.net/gh/KFCBach/mc-cv-assets@main/audio/test.wav" },
@@ -965,14 +967,20 @@
             used = true; nx = e.pageX - ox; ny = e.pageY - oy;
             if (!raf) raf = requestAnimationFrame(() => { place(nx, ny); raf = 0 });
         });
-            // VIDEO: điền mã YouTube (phần sau v=) vào youtube, hoặc link file .mp4 (dưới 20MB) vào src
-        const VIDEOS = [
-            { title: "Video 1", youtube: "oi7kII2_w_8?", src: "" },
-            { title: "Video 2", youtube: "", src: "" },
-            { title: "Video 3", youtube: "", src: "" }
-        ];
-        const shownVideos = VIDEOS.filter(v => v.youtube || v.src);
-        $('video-grid').replaceChildren(...(shownVideos.length ? shownVideos.map(v => {
+        // VIDEO: điền mã YouTube (phần sau v=) vào youtube, hoặc link file .mp4 (dưới 20MB) vào src
+        const VIDEOS = {
+            "Sự kiện": [
+                { title: "MC chào đầu năng lượng, sang trọng", youtube: "x1T7SYtDf4s", src: "" },
+                { title: "Dẫn dắt tọa đàm, biên tập lời dẫn khái quát nội dung", youtube: "J3vE4bCjhL8", src: "" },
+                { title: "Dẫn dắt Tọa đàm trực tuyến", youtube: "OmPXgx0_0YM", src: "" }
+            ],
+            "Truyền hình": [
+                { title: "Dẫn dắt truyền hình về ngày Nhà giáo Việt Nam", youtube: "NLzCrfuV8lY", src: "" },
+                { title: "Dẫn dắt truyền hình tự nhiên tươi vui", youtube: "oi7kII2_w_8", src: "" },
+                { title: "Dẫn dắt truyền hình nhẹ nhàng", youtube: "x1T7SYtDf4s", src: "" }
+            ]
+        };
+        function videoCard(v) {
             const card = document.createElement('article');
             card.className = 'card video-card';
             const frame = document.createElement('div');
@@ -982,6 +990,7 @@
                 f.src = 'https://www.youtube-nocookie.com/embed/' + v.youtube;
                 f.title = v.title;
                 f.loading = 'lazy';
+                f.referrerPolicy = 'strict-origin-when-cross-origin';
                 f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
                 f.allowFullscreen = true;
                 frame.append(f);
@@ -992,7 +1001,11 @@
             }
             card.append(frame, Object.assign(document.createElement('h3'), { textContent: v.title }));
             return card;
-        }) : [Object.assign(document.createElement('p'), { className: 'soft', textContent: 'Video sắp được cập nhật.' })]));
+        }
+        chips($('video-types'), Object.keys(VIDEOS), t => {
+            const shown = VIDEOS[t].filter(v => v.youtube || v.src);
+            $('video-grid').replaceChildren(...(shown.length ? shown.map(videoCard) : [Object.assign(document.createElement('p'), { className: 'soft', textContent: 'Video sắp được cập nhật.' })]));
+        });
     </script>
 </body>
 
